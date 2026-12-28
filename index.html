@@ -6,6 +6,7 @@
     <title>AI recipe generator</title>
     <link rel="stylesheet" href="src/style.css" />
     <script src="https://unpkg.com/typewriter-effect@3/dist/core.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.20.0/dist/axios.min.js"></script>
   </head>
   <body>
     <div class="container">
@@ -17,11 +18,12 @@
         <form id="recipe-generator-form">
           <input
             type="text"
-            placeholder="Enter your ingredients here"
+            placeholder="Enter up to 5 ingredients here"
             autofocus
             required
             autocomplete="off"
             class="ingredients-list"
+            id="user-ingredients-list"
           />
           <input type="submit" class="submit-button" />
         </form>
