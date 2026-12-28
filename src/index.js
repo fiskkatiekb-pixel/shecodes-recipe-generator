@@ -1,5 +1,4 @@
 function showRecipe(response) {
-  console.log("generated recipe");
   new Typewriter("#recipe", {
     strings: response.data.answer,
     autoStart: true,
@@ -22,10 +21,6 @@ function generateRecipe(event) {
   let recipeElement = document.querySelector("#recipe");
   recipeElement.classList.remove("hidden");
   recipeElement.innerHTML = `<span class="spinning-hourglass">⏳</span> Generating a recipe using ${ingredientsInput.value}...`;
-
-  console.log("generating recipe");
-  console.log(`prompt: ${prompt}`);
-  console.log(`context: ${context}`);
 
   axios.get(apiUrl).then(showRecipe);
 }
