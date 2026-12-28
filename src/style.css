@@ -20,12 +20,22 @@ h1 {
   color: rgb(156, 80, 80);
 }
 
-form {
+.form-container {
   padding: 30px;
   background-color: white;
   border-radius: 8px;
-  display: flex;
   margin-bottom: 30px;
+}
+
+form {
+  display: flex;
+}
+
+.suggestions {
+  line-height: 1.5;
+  margin-top: 6px;
+  opacity: 0.5;
+  font-size: 12px;
 }
 
 .ingredients-list {
@@ -57,6 +67,15 @@ form {
   padding: 20px;
   line-height: 1.5;
   border-left: 2px solid grey;
+}
+
+.hidden {
+  display: none;
+}
+
+.spinning-hourglass {
+  display: inline-block;
+  animation: hourglass-flip 2.5s ease-in-out infinite;
 }
 
 footer {
