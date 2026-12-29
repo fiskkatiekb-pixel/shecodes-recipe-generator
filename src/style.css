@@ -77,6 +77,19 @@ form {
   display: inline-block;
   animation: hourglass-flip 2.5s ease-in-out infinite;
 }
+@keyframes hourglass-flip {
+  0% {
+    transform: rotate(0deg);
+  }
+  40%,
+  50% {
+    transform: rotate(180deg);
+  }
+  90%,
+  100% {
+    transform: rotate(360deg);
+  }
+}
 
 footer {
   margin-top: 18px;
